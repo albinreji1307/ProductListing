@@ -1,3 +1,6 @@
 export default function Loader() {
-  return <p className="loader">Loading...</p>;
+  return  <div className="top-loader">
+          <div className="spinner-top"></div>
+          <p>Loading products...</p>
+        </div>
 }
